@@ -1,0 +1,167 @@
+.container {
+            position: relative;
+            background-color: black;
+            width: 100%;
+            border: 2px solid black;
+            height: 80vh;
+            --col1: aqua;
+            --col2: rgb(32, 236, 202);
+            --col3: rgb(38, 212, 243); 
+            --col4: rgb(25, 231, 145);
+            --col5: rgb(71, 185, 18);
+            --col6: rgb(221, 183, 13);
+            --col7: rgb(188, 7, 7);
+            --col8: rgb(21, 24, 199);
+            --col9: rgb(177, 7, 75);
+            --col10: rgb(24, 107, 3);
+            --col11: rgb(255, 255, 255);
+        }
+
+        .ball {
+            background-color: aqua;
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            bottom: 3px;
+            left: 3px;
+            border-radius: 50%;
+            animation: B_Ball 7s ease-out 0.5s infinite;
+        }
+        .ball:hover{
+            animation-play-state: paused;
+        }
+        @keyframes B_Ball {
+            0% {
+                transform: translate(0px, 0px);
+                background-color: aqua;
+            }
+
+            5% {
+                background-color: var(--col2);
+                transform: translate(35px, -140px);
+            }
+
+            10% {
+                background-color: var(--col3);
+                transform: translate(86px, -240px);
+            }
+
+            12% {
+                background-color: var(--col4);
+                transform: translate(131px, -252px);
+            }
+            15% {
+                background-color: var(--col5);
+                transform: translate(176px, -175px);
+            }
+            18% {
+                background-color: var(--col6);
+                transform: translate(221px, -75px);
+            }
+
+            20% {
+                background-color: var(--col7);
+                transform: translate(265px, 0px);
+            }
+            25% {
+                background-color: var(--col8);
+                transform: translate(314px, -110px);
+            }
+
+            30% {
+                background-color: var(--col9);
+                transform: translate(360px, -190px);
+            }
+            32% {
+                background-color: var(--col10);
+                transform: translate(403px, -200px);
+            }
+            35% {
+                background-color: var(--col1);
+                transform: translate(449px, -140px);
+            }
+            38% {
+                background-color: var(--col2);
+                transform: translate(495px, -70px);
+            }
+
+            40% {
+                background-color: var(--col3);
+                transform: translate(541px, 0px);
+            }
+            45% {
+                background-color: var(--col4);
+                transform: translate(587px, -80px);
+            }
+            50% {
+                background-color: var(--col5);
+                transform: translate(633px, -140px);
+            }
+            52% {
+                background-color: var(--col6);
+                transform: translate(680px, -150px);
+            }
+            55% {
+                background-color: var(--col7);
+                transform: translate(725px, -100px);
+            }
+            58% {
+                background-color: var(--col8);
+                transform: translate(771px, -50px);
+            }
+            60% {
+                background-color: var(--col9);
+                transform: translate(817px, 0px);
+            }
+            
+            65% {
+                background-color: var(--col10);
+                transform: translate(863px, -50px);
+            }
+            70% {
+                background-color: var(--col11);
+                transform: translate(909px, -95px);
+            }
+
+            72% {
+                background-color: var(--col1);
+                transform: translate(955px, -100px);
+            }
+            75% {
+                background-color: var(--col2);
+                transform: translate(1000px, -50px);
+            }
+            78% {
+                background-color: var(--col3);
+                transform: translate(1047px, -20px);
+            }
+            80% {
+                background-color: var(--col4);
+                transform: translate(1093px, 0px);
+            }
+            85% {
+                background-color: var(--col5);
+                transform: translate(1139px, -24px);
+            }
+            90% {
+                background-color: var(--col6);
+                transform: translate(1185px, -48px);
+            }
+            92% {
+                background-color: var(--col7);
+                transform: translate(1231px, -52px);
+            }
+            95% {
+                background-color: var(--col8);
+                transform: translate(1276px, -35px);
+            }
+            98% {
+                background-color: var(--col9);
+                transform: translate(1321px, -17px);
+            }
+
+            100% {
+                background-color: var(--col10);
+                transform: translate(1366px, 0px);
+            }
+        }
